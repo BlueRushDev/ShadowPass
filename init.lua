@@ -1,0 +1,11 @@
+assert((CBW_Battle), "\x8E".."M06_BattlePass: ".."\x80".."Battlemod must be loaded before this mod!")
+
+dofile("PBT3.lua")
+dofile("SHADOW-CHASSIS.lua")
+dofile("SHADOW-CONFIG.lua")
+dofile("SHADOW-MONITOR.lua")
+dofile("SHADOW-BATTLE.lua")
+dofile("SHADOW-MAIN.lua")
+dofile("SHADOW-MOTOR.lua")
+dofile("SHADOW-SKATECOLOR.lua")
+dofile("shadow.lua")

@@ -1,0 +1,50 @@
+Sprite2 NFLY
+{
+	Skin shadow
+	Frame A
+	{
+		XPivot 30
+		YPivot 29
+		RotAxis Z
+	}
+}
+
+Sprite2 NDRL
+{
+	Skin shadow
+	Frame A
+	{
+		XPivot 30
+		YPivot 29
+		RotAxis Z
+	}
+	Frame B
+	{
+		XPivot 24
+		YPivot 16
+		RotAxis Z
+	}
+	Frame C
+	{
+		XPivot 30
+		YPivot 20
+		RotAxis Z
+	}
+	Frame D
+	{
+		XPivot 24
+		YPivot 16
+		RotAxis Z
+	}
+}
+
+Sprite2 NPUL
+{
+	Skin shadow
+	Frame A
+	{
+		XPivot 30
+		YPivot 29
+		RotAxis Z
+	}
+}

@@ -1,0 +1,1 @@
+-prefile _BattleMod.pk3 -skipintro +skin shadow +wait 3 +color black +battle_preround 0  

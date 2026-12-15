@@ -1,0 +1,13 @@
+Character
+SkinName = shadow
+DisplayName = Shadow
+OppositeColor = SKINCOLOR_SEAFOAM
+TagTextColor = SKINCOLOR_BLACK
+TagOutlineColor = SKINCOLOR_CRIMSON
+PlayerText = ^2Shadow^0 is incredibly versatile but difficult to master. 
+
+^2Ability:^0 Chaos Snap
+Shadow can teleport twice in any direction. He will perform a Homing Attack if enemies are nearby.
+
+^2Tip:^0 When locked onto a target, hold down jump to retain a portion of your momentum after defeating the enemy. Tap jump will cut your horizontal speed entirely!
+#

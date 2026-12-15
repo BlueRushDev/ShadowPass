@@ -1,0 +1,25 @@
+Freeslot
+#SKINCOLOR_SHADOWGLOW -- freeslotted in Lua, see SHADOW-BATTLE.lua
+SKINCOLOR_SHADOWAURA
+SKINCOLOR_SHADOWSKATE
+SKINCOLOR_SUPERSKATE
+
+Skincolor SKINCOLOR_SHADOWGLOW
+name = ShadowGlow
+ramp = 205, 205, 204, 204, 203, 203, 202, 202, 201, 201, 200, 200, 252, 252, 0, 0
+accessible = false
+
+Skincolor SKINCOLOR_SHADOWAURA
+name = ShadowAura
+ramp = 73, 73, 73, 73, 73, 73, 73, 73, 73, 73, 73, 73, 73, 73, 73, 73
+accessible = false
+
+Skincolor SKINCOLOR_SHADOWSKATE
+name = ShadowSkate
+ramp = 1, 73, 73, 73, 73, 54, 54, 54, 54, 54, 36, 36, 36, 36, 36
+accessible = false
+
+Skincolor SKINCOLOR_SUPERSKATE
+name = SuperSkate
+ramp = 1, 177, 177, 177, 177, 192, 192, 192, 192, 192, 204, 204, 204, 204, 204
+accessible = false

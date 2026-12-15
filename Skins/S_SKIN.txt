@@ -1,0 +1,22 @@
+name = shadow
+flags = SF_SUPER
+realname = Shadow
+hudname = SHADOW
+charsel = CHRSHAD
+face = LIVSHAD
+superface = LIVSSHD
+startcolor = 96
+prefcolor = Black
+prefoppositecolor = Seafoam
+supercolor = Tan
+ability = CA_HOMINGTHOK
+actionspd = 100
+normalspeed = 36
+thrustfactor = 5
+accelstart = 96
+acceleration = 40
+thokitem = MT_SHADOW_TRAIL
+spinitem = MT_SHADOW_TRAIL
+followitem = MT_SHADOW_SKATEFLAME
+
+DSJUMP = DSSHADJM
